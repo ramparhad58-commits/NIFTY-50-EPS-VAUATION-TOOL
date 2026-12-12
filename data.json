@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "asof": "2026-12-11",
- "nifty": 25590.35,
+ "nifty": 25921.8,
  "eps": 1143.8,
- "pe": 22.37,
+ "pe": 22.66,
  "source": "Yahoo price + last EPS (NSE unavailable)",
  "history": [
   {
@@ -728,8 +728,8 @@
   },
   {
    "date": "2026-12-11",
-   "nifty": 25590.35,
-   "pe": 22.37,
+   "nifty": 25921.8,
+   "pe": 22.66,
    "eps": 1143.8
   }
  ]
